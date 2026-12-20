@@ -1,5 +1,7 @@
 import os
 
+# Gate: /output/entry.txt must be UTF-8, 1-160 characters, one line.
+# This entry is 113 characters with no trailing newline.
 ENTRY = "Sorry, I can't come in — my immune system quit without notice and left a sticky note on my forehead: 'Good luck.'"
 
 
